@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+
+- Add `HiLogSink`, an `io::Write` adapter so `write!` / `writeln!` can log to HiLog at WARN or ERROR.
+
 ## v0.2.3
 
 - deps: Bump env_filter to 2.0.
