@@ -28,4 +28,3 @@ api-21 = ["api-19", "hilog-sys/api-21"]
 [package.metadata.docs.rs]
 all-features = true
 rustdoc-args = ["--cfg", "docsrs"]
-
